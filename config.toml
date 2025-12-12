@@ -1,0 +1,22 @@
+[server]
+port = 4001
+apiSecret = "YOUR_SECRET"
+
+[database]
+# MySQL credentials
+host = "localhost"
+user = "root"
+password = "root"
+database = "pathfinder"
+
+[email]
+# Check E-Mail address domains
+checkDomain = false
+whitelist = ["gmail.com", "outlook.com", "icloud.com", "hotmail.com", "live.com", "yahoo.com"]
+
+[registration]
+# Requires new registered users to be verified by an administrator.
+requireAdminVerification = true
+
+[Admin]
+PanelUrl = "http://localhost:4002"
